@@ -1,5 +1,3 @@
-# Ratchatapol Phuangamphan
-
 ## Firewalls
 
 > Int'l Computer Security Day — Ratchatapol Phuangamphan
