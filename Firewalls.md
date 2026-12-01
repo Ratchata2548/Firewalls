@@ -26,7 +26,7 @@
 
 ## 5. ภาพรวมการทำงาน
 
-![Firewalls Overview](images/firewalls-overview.svg)
+![Firewalls Overview](Newfolder/firewalls-overview.svg)
 
 ## แหล่งอ้างอิง
 
