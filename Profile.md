@@ -4,4 +4,4 @@
 - **Gender:** Male
 ## Computer Science at Kasetsart University Sriracha campus (KU83) (CS27)
 
-![MyProfile](New folder/MyProfile.jpg)
+![Profile](Newfolder/MyProfile.jpg)
