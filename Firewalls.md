@@ -1,4 +1,4 @@
-# [Ratchatapol Phuangamphan]
+# Ratchatapol Phuangamphan
 
 ## Firewalls
 
