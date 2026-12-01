@@ -1,5 +1,3 @@
-## [Ratchatapol Phuangamphan](https://ratchata2548.github.io/)
-
 ## Firewalls
 
 > Int'l Computer Security Day — Ratchatapol Phuangamphan
