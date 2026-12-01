@@ -1,4 +1,4 @@
-# Firewalls
+# Firewall
 
 > **Int'l Computer Security Day** — Ratchatapol Phuangamphan
 
