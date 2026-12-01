@@ -1,4 +1,4 @@
-# Ratchatapol Phuangamphan
+# [Ratchatapol Phuangamphan](https://Ratchata2548.github.io/)
 
 ## Firewalls
 
@@ -23,6 +23,10 @@
 ### Blocking Unauthorized Access
 
 ผู้ใช้ภายนอกพยายามเชื่อมต่อเข้ากับระบบภายในของบริษัทผ่าน Port ที่ไม่ได้รับอนุญาต โดย Firewalls ตรวจสอบ Traffic แล้วพบว่า Port ดังกล่าวไม่ได้อยู่ในกฎที่อนุญาต จึง Block การเชื่อมต่อ ทำให้ผู้ใช้รายนั้นไม่สามารถเข้าถึงระบบผ่าน Port นั้นได้
+
+## 5. ภาพรวมการทำงาน
+
+![Firewalls Overview](images/firewalls-overview.svg)
 
 ## แหล่งอ้างอิง
 
